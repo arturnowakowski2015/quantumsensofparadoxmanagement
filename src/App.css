@@ -1,0 +1,76 @@
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  display: grid;
+  gap: 16px;
+}
+
+.panel {
+  border: 1px solid #2e2e2e;
+  border-radius: 12px;
+  padding: 16px;
+  background: #171717;
+}
+
+.panel h1,
+.panel h2 {
+  margin-top: 0;
+}
+
+.snippet-list,
+.race-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  display: grid;
+  gap: 8px;
+}
+
+.snippet-list button {
+  width: 100%;
+  text-align: left;
+  border: 1px solid #343434;
+  border-radius: 8px;
+  background: #101010;
+  color: inherit;
+  padding: 10px;
+  display: grid;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.snippet-list button.active {
+  border-color: #5a80ff;
+  box-shadow: 0 0 0 1px #5a80ff inset;
+}
+
+.race-list li {
+  border: 1px solid #343434;
+  border-radius: 8px;
+  padding: 10px;
+  display: grid;
+  gap: 4px;
+}
+
+.race-list li.winner {
+  border-color: #39a65d;
+  box-shadow: 0 0 0 1px #39a65d inset;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+}
+
+input[type='range'] {
+  width: 100%;
+}
+
+.formula {
+  font-size: 1.1rem;
+  padding: 8px 10px;
+  background: #101010;
+  border-radius: 8px;
+  overflow: auto;
+}
