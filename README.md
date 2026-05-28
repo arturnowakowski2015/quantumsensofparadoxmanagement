@@ -15,3 +15,9 @@ and evaluates RAG-like outputs against the final computed result.
 npm install
 npm run dev
 ```
+
+
+
+
+1. conclusion => proving the quantum entanglement theorem of any grammar
+```
